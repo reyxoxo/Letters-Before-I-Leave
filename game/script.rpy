@@ -3,7 +3,10 @@
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
 
-define e = Character("Eileen")
+define r = Character("Reah", color="#ff0000")
+define m = Character("Mom", color="#0000ff")
+define d = Character("Dad", color="#00ff00")
+
 
 
 # The game starts here.
@@ -17,10 +20,21 @@ label start:
     scene bg room
 
     # This shows a character sprite. A placeholder is used, but you can
-    # replace it by adding a file named "eileen happy.png" to the images
+    # replace it by adding a file named "... happy.png" to the images
     # directory.
 
-    show eileen happy
+    show ... happy
+    "The room is cluttered with your belongings."
+    "Where do you want to start?"
+
+    menu:
+
+        "Clean up the desk":
+            jump clean_up
+        "Look through your closet":
+            jump closet
+        "Go to the store":
+            jump go_to_store
 
     # These display lines of dialogue.
 
